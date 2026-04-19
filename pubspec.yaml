@@ -1,0 +1,28 @@
+name: recorder
+description: VisNav drive recorder — saves camera frames and sensor log for replay.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  camera: ^0.10.5+9
+  geolocator: ^12.0.0
+  sensors_plus: ^4.0.2
+  path_provider: ^2.1.3
+  permission_handler: ^11.3.1
+  share_plus: ^12.0.2
+  wakelock_plus: ^1.2.8
+  archive: ^3.6.1
+  flutter_image_compress: ^2.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
